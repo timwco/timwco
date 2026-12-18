@@ -28,7 +28,7 @@
   <% else %>
     <!-- No featured image - standard header layout -->
     <header class="mb-12">
-      <h1 class="mb-6 px-4"><%= @post.title %></h1>
+      <h1 class="text-4xl mb-6 px-4"><%= @post.title %></h1>
 
       <% if @post.abstract.present? %>
         <p class="text-xl mb-4 leading-relaxed px-4" style="color: var(--base-text-secondary);">
@@ -41,7 +41,7 @@
 
   <div class="flex flex-col md:flex-row gap-12">
     <!-- Main content -->
-    <div class="flex-1 content">
+    <div class="flex-1 content post-content">
       <%= @post.rendered_html.html_safe %>
     </div>
 

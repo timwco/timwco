@@ -148,6 +148,37 @@ h2.heading-2 {
   }
 }
 
+/* Post Content (post pages only) */
+.post-content {
+  h1,h2,h3,h4,h5,h6 {
+    @apply font-bold leading-tight mt-12 mb-4;
+  }
+  h1,h2 {
+    @apply text-3xl;
+  }
+  h3 {
+    @apply text-2xl;
+  }
+  h4 {
+    @apply text-xl;
+  }
+  h5 {
+    @apply text-lg;
+  }
+  h6 {
+    @apply text-base;
+  }
+  > :first-child {
+    @apply mt-0;
+  }
+  ol {
+    @apply list-decimal list-inside mb-8 pl-4;
+  }
+  li > ol {
+    @apply mb-0;
+  }
+}
+
 /* Markdown Image Utilities */
 .img-full {
   @apply w-full h-auto rounded-lg shadow-lg mb-8;
