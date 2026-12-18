@@ -151,10 +151,10 @@ h2.heading-2 {
 /* Post Content (post pages only) */
 .post-content {
   h1,h2,h3,h4,h5,h6 {
-    @apply font-bold leading-tight mt-12 mb-4;
+    @apply font-bold leading-tight mt-10 mb-4 dark:text-(--base-text);
   }
   h1,h2 {
-    @apply text-3xl;
+    @apply text-3xl mt-16;
   }
   h3 {
     @apply text-2xl;
@@ -171,11 +171,24 @@ h2.heading-2 {
   > :first-child {
     @apply mt-0;
   }
+  ol,ul {
+    @apply list-outside mb-8 pl-8 text-lg leading-[1.7];
+  }
   ol {
-    @apply list-decimal list-inside mb-8 pl-4;
+    @apply list-decimal;
+  }
+  li + li {
+    @apply mt-3;
+  }
+  /* Nested lists */
+  li > ol, li > ul {
+    @apply mt-1 mb-0;
   }
   li > ol {
-    @apply mb-0;
+    @apply list-[lower-alpha];
+  }
+  li li + li {
+    @apply mt-1;
   }
 }
 
